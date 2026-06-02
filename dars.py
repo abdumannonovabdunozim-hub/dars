@@ -1,2 +1,1 @@
-print("salom")
-print("qaleysan")
+print(2+2)
